@@ -1,0 +1,351 @@
+:root {
+  --warna-bg: #23345b;
+  --warna-card: #1e293b;
+  --warna-teks: #f1f5f9;
+  --warna-abu: #cbd5e1;
+  --warna-utama: #38bdf8;
+  --warna-hover: #7dd3fc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, var(--warna-bg), #1a2238);
+  color: var(--warna-teks);
+  min-height: 100vh;
+}
+
+.navbar {
+  width: 100%;
+  background: var(--warna-card);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.nav-left h1 {
+  color: var(--warna-utama);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav-center {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: var(--warna-bg);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 5px 12px;
+  width: 280px;
+}
+
+.search-box .search-icon {
+  color: var(--warna-utama);
+  margin-right: 10px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--warna-teks);
+  flex: 1;
+  font-size: 14px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: var(--warna-teks);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  color: var(--warna-utama);
+}
+
+main .container {
+  max-width: 1100px;
+  margin: 120px auto 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+main .profile {
+  background: var(--warna-card);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+main .profile img {
+  width: 600px;
+  height: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+main .profile-content {
+  text-align: center;
+}
+
+main .profile-content h1 {
+  font-size: 28px;
+  color: var(--warna-utama);
+}
+
+main .profile-content p {
+  font-size: 16px;
+  color: var(--warna-abu);
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+main .profile-content button {
+  background: var(--warna-utama);
+  color: var(--warna-bg);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  margin-top: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+main .profile-content button:hover {
+  background: var(--warna-hover);
+  transform: scale(1.05);
+}
+
+main .skill-box {
+  background: var(--warna-card);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+main .skill-box h2 {
+  color: var(--warna-utama);
+  margin-bottom: 20px;
+}
+
+main .skill-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+main .skill-grid img {
+  width: 60px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+main .skill-grid img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px var(--warna-utama);
+}
+
+.project {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.project h2 {
+  color: var(--warna-utama);
+  margin-bottom: 30px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: var(--warna-card);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  main .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+ .project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+/* ============================
+   PROJECT SECTION
+============================ */
+.project-section {
+  padding: 80px 0;
+  width: 80%;
+  margin: auto;
+  color: #fff;
+}
+
+.project-section h3 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 60px;
+  font-family: "Press Start 2P", cursive;
+}
+
+.project-container {
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: #1c1c22;
+  padding: 30px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0px 0px 50px #ffffff2b;
+}
+
+.project-card img {
+  width: 280px;
+  border-radius: 8px;
+}
+
+.project-text h4 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.project-text p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cfcfcf;
+}
+
+/* glowing button */
+.project-btn {
+  margin-top: 15px;
+  padding: 10px 22px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #000;
+  font-weight: 600;
+  box-shadow: 0 0 40px #ffffffb7;
+  transition: 0.2s;
+}
+
+.project-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ============================
+   CONTACT FORM
+============================ */
+.contact-section {
+  margin-top: 120px;
+  text-align: center;
+  color: #fff;
+}
+
+.contact-section h3 {
+  font-size: 26px;
+  margin-bottom: 40px;
+  font-family: "Press Start 2P", cursive;
+}
+
+.contact-form {
+  width: 80%;
+  max-width: 850px;
+  margin: auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 0 70px #ffffffa9;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input-contact {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid #000;
+  font-size: 14px;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #000;
+  background: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  transform: scale(1.05);
+}
